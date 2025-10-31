@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sariputi Vamsikrishna — Portfolio</title>
+  <meta name="description" content="AI/ML/DS & Product Management portfolio — projects, education, contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Home">
+        <svg class="logo-mark" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <linearGradient id="gradA" x1="0" x2="1">
+              <stop offset="0" stop-color="#6dd3ff"/><stop offset="1" stop-color="#8b5cf6"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#gradA)"/>
+        </svg>
+        <span class="brand-text"><strong>Vamsi Krishna</strong></span>
+      </a>
+
+      <nav id="mainNav" class="main-nav" role="navigation" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Toggle theme" aria-pressed="false">🌗</button>
+        <button id="navToggle" class="icon-btn nav-mobile" aria-controls="mainNav" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-label="Hero">
+      <canvas id="heroParticles" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-bg" style="background-image:url('images/profile_blur_bg.jpg');" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-left glass-card reveal">
+          <h1 class="hero-title">Sariputi <span class="surname">Vamsikrishna</span></h1>
+          <p class="tagline">Where Machine Intelligence meets Product Thinking</p>
+
+          <p class="rotator">I work in <span id="rotatingRole" class="rotating-role" aria-live="polite">AI</span></p>
+
+          <p class="hero-blurb hero-text">Final-year Computer Science student at VIT Vellore. I build ML prototypes, data-driven systems, and lead technical events — combining technical rigor with product thinking.</p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">See Projects</a>
+            <button class="btn ghost" id="openIntro">Quick Intro</button>
+          </div>
+
+          <ul class="meta-list meta-text">
+            <li><strong>Open to:</strong> AI, ML, DS, Project Manager, Product Management</li>
+            <li><strong>Top skills:</strong> Java · Python · SQL · AWS</li>
+            <li><strong>Contact:</strong> <a href="mailto:vk5803997@gmail.com">vk5803997@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <!-- HERO RIGHT: compact profile card -->
+        <aside class="hero-right">
+          <div class="profile-card glass-card reveal">
+            <img src="images/profile_circle.png" alt="Profile" class="profile-circle-small" />
+            <h3 class="profile-name">Vamsi Krishna</h3>
+            <p class="profile-degree muted">B.Tech (CSE) — VIT Vellore</p>
+
+            <div class="skills-mini">
+              <span class="chip">AI/ML</span>
+              <span class="chip">Data Science</span>
+              <span class="chip">Product Mgmt</span>
+            </div>
+
+            <div class="profile-actions">
+              <a class="btn outline resume-link" href="resume/Vamsi-Krishna-Resume.pdf" download>Resume</a>
+              <a class="btn inline" href="https://github.com/Vamsikrishna33333" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn inline" href="https://www.linkedin.com/in/sariputi-vamsikrishna-210a18222/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse"><span></span></div>
+        <div class="arrow">⬇</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <div class="container about-wrapper">
+        <!-- left: quick facts -->
+        <aside class="about-sidebar glass-card reveal">
+          <img src="images/profile_shadow.png" alt="Vamsi Krishna" class="about-photo" />
+          <ul class="quick-facts">
+            <li class="quick-text"><i class="fa-solid fa-graduation-cap"></i> B.Tech CSE - VIT Vellore (2025)</li>
+            <li class="quick-text"><i class="fa-solid fa-location-dot"></i> India</li>
+            <li class="quick-text"><i class="fa-solid fa-language"></i> Telugu, English, Hindi</li>
+            <li class="quick-text"><i class="fa-solid fa-brain"></i> AI, ML, Product</li>
+          </ul>
+        </aside>
+
+        <!-- right: about content -->
+        <div class="about-content glass-card reveal">
+          <h2>About Me</h2>
+
+          <p class="hero-text">
+            I'm a final-year Computer Science student at VIT Vellore with hands-on experience in software development, cloud technologies, and machine learning.
+            Along with strong technical expertise, I've developed management and coordination skills as a core member of IEEE MTTS, leading team activities and events.
+            Passionate about solving real-world problems, I'm exploring both software engineering and management-focused roles to grow as a versatile professional.
+          </p>
+
+          <h3>Highlights</h3>
+          <ul>
+            <li>AWS Cloud Practitioner • Oracle Generative AI Certified</li>
+            <li>Core member — IEEE MTTS (Event coordination & leadership)</li>
+            <li>Strong technical + management balance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <header class="section-head reveal"><h2>Skills</h2><p class="section-sub">Technical competencies</p></header>
+        <div class="skills-grid">
+          <div class="skill glass-card reveal">
+            <h4>Java</h4>
+            <div class="progress" data-value="90" aria-hidden="true"></div>
+            <small class="muted">Algorithms, OOP, backend fundamentals</small>
+          </div>
+
+          <div class="skill glass-card reveal">
+            <h4>Python</h4>
+            <div class="progress" data-value="85" aria-hidden="true"></div>
+            <small class="muted">ML prototyping, scripting</small>
+          </div>
+
+          <div class="skill glass-card reveal">
+            <h4>SQL</h4>
+            <div class="progress" data-value="82" aria-hidden="true"></div>
+            <small class="muted">Relational modeling & optimization</small>
+          </div>
+
+          <div class="skill glass-card reveal">
+            <h4>AWS</h4>
+            <div class="progress" data-value="70" aria-hidden="true"></div>
+            <small class="muted">Cloud concepts & services</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <header class="section-head reveal"><h2>Selected Projects</h2><p class="section-sub">Hover or click a card to explore</p></header>
+
+        <div class="projects-grid">
+          <article class="project-card tilt reveal" data-title="Image Inpainting Model" data-desc="UNet & partial conv image restoration." data-image="images/project-inpainting.jpg.png">
+            <div class="project-media"><img src="images/project-inpainting.jpg.png" alt="Image Inpainting"></div>
+            <div class="project-body"><h3>Image Inpainting</h3><p class="muted">Perceptual loss based reconstruction.</p></div>
+            <div class="glow"></div>
+          </article>
+
+          <article class="project-card tilt reveal" data-title="NLP Text Summarizer" data-desc="Extractive & abstractive summarization; demo API." data-image="images/project-summarizer.jpg.png">
+            <div class="project-media"><img src="images/project-summarizer.jpg.png" alt="NLP Summarizer" loading="lazy"></div>
+            <div class="project-body"><h3>NLP Text Summarizer</h3><p class="muted">Extractive & abstractive approaches; demo API.</p></div>
+            <div class="glow"></div>
+          </article>
+
+          <article class="project-card tilt reveal" data-title="Quora Question-Pair AI" data-desc="Duplicate question detection using embeddings and classifiers." data-image="images/project-quora.jpg.png">
+            <div class="project-media"><img src="images/project-quora.jpg.png" alt="Quora Similarity"></div>
+            <div class="project-body"><h3>Quora Similarity</h3><p class="muted">Embeddings & classifier pipeline.</p></div>
+            <div class="glow"></div>
+          </article>
+
+          <article class="project-card tilt reveal" data-title="Movie Recommendation" data-desc="Content-based TF-IDF recommender." data-image="images/project-movie.jpg.png">
+            <div class="project-media"><img src="images/project-movie.jpg.png" alt="Movie Recommender"></div>
+            <div class="project-body"><h3>Movie Recommendation</h3><p class="muted">Content-based similarity & recommendations.</p></div>
+            <div class="glow"></div>
+          </article>
+
+          <article class="project-card tilt reveal" data-title="AI Training Scenarios" data-desc="RL & scenario training experiments (PPO)." data-image="images/project-rl.jpg.png">
+            <div class="project-media"><img src="images/project-rl.jpg.png" alt="AI Training"></div>
+            <div class="project-body"><h3>AI Training in Diverse Scenarios</h3><p class="muted">PPO training & reward shaping.</p></div>
+            <div class="glow"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  Project Modal -->
+    <dialog id="projectModal" class="modal glass-card">
+      <button id="closeModal" class="btn ghost" style="float:right;">✕</button>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" style="width:100%;border-radius:12px;margin:0.5rem 0;" alt="Project details">
+      <p id="modalDesc"></p>
+      <div id="modalTech"></div>
+    </dialog>
+
+    <!-- EDUCATION + CERTIFICATIONS SIDE-BY-SIDE -->
+    <section id="edu-cert" class="section">
+      <div class="container two-timelines reveal">
+        <div class="timeline-col education-col">
+          <header class="section-head"><h2>Education Timeline</h2></header>
+          <ol class="timeline-list">
+            <li class="timeline-item timeline-hoverable">
+              <time datetime="2025-05">2025</time>
+              <article><h3>B.Tech — Computer Science</h3><p>VIT Vellore — CGPA 8.53/10</p></article>
+            </li>
+            <li class="timeline-item timeline-hoverable">
+              <time datetime="2021-05">2021</time>
+              <article><h3>12th — Narayana Jr College</h3><p>95.7%</p></article>
+            </li>
+            <li class="timeline-item timeline-hoverable">
+              <time datetime="2019-05">2019</time>
+              <article><h3>10th — Keshava Reddy E.M High School</h3><p>CGPA 10/10</p></article>
+            </li>
+          </ol>
+        </div>
+
+        <div class="timeline-col certs-col">
+          <header class="section-head"><h2 id="certifications">Certifications</h2></header>
+          <ol class="timeline-list">
+            <li class="timeline-item timeline-hoverable">
+              <time datetime="2023-11">2023</time>
+              <article><h3>AWS Cloud Practitioner</h3><p>Certificate on AWS fundamentals.</p></article>
+            </li>
+            <li class="timeline-item timeline-hoverable">
+              <time datetime="2023-07">2023</time>
+              <article><h3>Oracle Generative AI</h3><p>Generative AI course.</p></article>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <header class="section-head reveal"><h2>Contact</h2></header>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form glass-card reveal" novalidate>
+            <label class="field"><span class="field-label">Full name</span><input type="text" name="name" placeholder="Your full name" required minlength="2" /></label>
+            <label class="field"><span class="field-label">Email</span><input type="email" name="email" placeholder="you@domain.com" required /></label>
+            <label class="field"><span class="field-label">Phone</span><input type="tel" name="phone" placeholder="9390040880" pattern="[0-9]{10}" /></label>
+            <label class="field"><span class="field-label">Preferred date</span><input type="date" name="date" /></label>
+            <label class="field"><span class="field-label">Budget (₹)</span><input type="range" name="budget" min="0" max="200000" step="1000" value="50000" /><output name="budgetOutput">₹50,000</output></label>
+            <label class="field"><span class="field-label">Highlight color</span><input type="color" name="accent" value="#6dd3ff" /></label>
+            <label class="field"><span class="field-label">Message</span><textarea name="message" rows="5" placeholder="Describe your project..." required></textarea></label>
+
+            <div class="form-actions"><button type="submit" class="btn primary">Send Message</button><button type="reset" class="btn ghost">Reset</button></div>
+          </form>
+
+          <aside class="contact-info glass-card reveal">
+            <h3>Contact Info</h3>
+            <p class="muted">Email: <a href="mailto:vk5803997@gmail.com">vk5803997@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/Vamsikrishna33333">Vamsikrishna33333</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/sariputi-vamsikrishna-210a18222/">Sariputi Vamsikrishna</a></p>
+
+            <h4>Certificates</h4>
+            <div class="certifications"><div class="cert-badge">AWS</div><div class="cert-badge">Oracle AI</div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq section">
+      <div class="container">
+        <header class="section-head reveal"><h2>FAQ</h2></header>
+        <div class="faq-list reveal">
+          <details><summary>What roles are you looking for?</summary><p>AI/ML/DS & Product/Project Management roles combining technical and leadership skills.</p></details>
+          <details><summary>Do you accept freelance work?</summary><p>Occasionally — depends on scope & timeline. Use contact form with details.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="copyright">© <span id="year"></span> Sariputi Vamsikrishna</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog id="introDialog" class="dialog"><article class="dialog-inner"><h3>Quick Intro</h3><p>Final-year CS student focusing on AI/ML, Data Science and Product thinking.</p><div class="dialog-actions"><button id="closeIntro" class="btn ghost">Close</button></div></article></dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
